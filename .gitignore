@@ -1,0 +1,85 @@
+﻿# CodeAlpha Credit Scoring Model
+
+## Project Overview
+
+This project predicts an individual's creditworthiness
+using Machine Learning classification algorithms.
+
+Developed as part of the CodeAlpha Machine Learning Internship.
+
+## Dataset
+
+German Credit Risk Dataset (UCI Machine Learning Repository).
+
+- Total Records: 1000
+- Input Features: 20
+- Target Classes: Good Credit and Bad Credit
+
+## Machine Learning Algorithms
+
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+## Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 70.50% |
+| Decision Tree | 68.50% |
+| Random Forest | 77.00% |
+
+Best Model: Random Forest
+
+## Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- Confusion Matrix
+- Feature Importance
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Streamlit
+- Joblib
+
+## Project Structure
+
+```text
+CodeAlpha_Credit_Scoring_Model/
+├── dataset/
+├── models/
+├── outputs/
+├── notebooks/
+├── main.py
+├── eda.py
+├── preprocessing.py
+├── train_model.py
+├── evaluation.py
+├── predict.py
+├── app.py
+├── requirements.txt
+└── README.md
+git clone YOUR_GITHUB_REPOSITORY_URL
+pip install -r requirements.txt
+python -m streamlit run app.py
+
+### 10.2 – Create .gitignore
+
+```powershell
+@'
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env

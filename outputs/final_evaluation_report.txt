@@ -1,0 +1,10 @@
+RANDOM FOREST EVALUATION REPORT
+
+              precision    recall  f1-score   support
+
+  Bad Credit       0.68      0.43      0.53        60
+ Good Credit       0.79      0.91      0.85       140
+
+    accuracy                           0.77       200
+   macro avg       0.74      0.67      0.69       200
+weighted avg       0.76      0.77      0.75       200
